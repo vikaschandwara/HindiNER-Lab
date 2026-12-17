@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.ipynb_checkpoints/
+runs/
+artifacts/
+hf_dataset/
+hf_model/
+*.safetensors
+*.zip

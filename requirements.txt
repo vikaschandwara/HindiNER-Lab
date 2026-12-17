@@ -1,0 +1,11 @@
+# Original Kaggle GPU environment used Python 3.13.18.
+# Install a CUDA-capable PyTorch 2.11.0 build (original: 2.11.0+cu130).
+torch==2.11.0
+transformers==5.20.2
+peft==0.21.2
+huggingface_hub
+accelerate
+safetensors
+numpy
+pandas
+tqdm

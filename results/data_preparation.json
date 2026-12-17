@@ -1,0 +1,68 @@
+{
+  "dataset_revision": "9d4f21ac57d11ed4f9ea64854fdc9f5618e61acc",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "seed": 42,
+  "max_sequence_length": 512,
+  "system_prompt": "Extract named entities from Hindi sentences. Return only a valid JSON object with an entities array. Each entity must have text and type. Allowed types: PER (person), ORG (organisation), LOC (location). Copy the entity text exactly from the input sentence. If no entities are present, return {\"entities\":[]}.",
+  "cleaning_statistics": {
+    "train": {
+      "input_rows": 985787,
+      "eligible_rows": 955930,
+      "removed_invalid_bio": 3822,
+      "removed_conflicting_annotation": 2929,
+      "removed_punctuation_only_entity": 110,
+      "removed_validation_overlap": 722,
+      "removed_duplicate": 22253,
+      "removed_test_overlap": 21,
+      "sampled_rows": 6500
+    },
+    "validation": {
+      "input_rows": 13460,
+      "removed_test_overlap": 357,
+      "eligible_rows": 13035,
+      "removed_invalid_bio": 56,
+      "removed_duplicate_validation_group": 10,
+      "removed_punctuation_only_entity": 2,
+      "sampled_rows": 1500
+    }
+  },
+  "training_length_statistics": {
+    "input_candidates": 6500,
+    "accepted": 6416,
+    "removed_overlength": 84,
+    "mean_tokens": 220.34861538461539,
+    "p95_tokens": 391.0,
+    "max_tokens": 833
+  },
+  "validation_length_statistics": {
+    "input_candidates": 1500,
+    "accepted": 1482,
+    "removed_overlength": 18,
+    "mean_tokens": 223.808,
+    "p95_tokens": 386.04999999999995,
+    "max_tokens": 870
+  },
+  "main_training": {
+    "sentences": 5000,
+    "ORG": 3347,
+    "PER": 3653,
+    "LOC": 3440,
+    "no_entity_sentences": 449
+  },
+  "ablation_training": {
+    "sentences": 2500,
+    "ORG": 1644,
+    "PER": 1857,
+    "LOC": 1721,
+    "no_entity_sentences": 212
+  },
+  "validation": {
+    "sentences": 500,
+    "PER": 366,
+    "ORG": 307,
+    "LOC": 370,
+    "no_entity_sentences": 55
+  },
+  "final_leakage_checks": "passed"
+}

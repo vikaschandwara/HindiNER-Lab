@@ -1,0 +1,52 @@
+{
+  "experiment": "main_5000",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "training_examples": 5000,
+  "validation_examples": 500,
+  "trainable_parameters": 8798208,
+  "gpu": "Tesla T4",
+  "gpu_memory_gb": 14.56219482421875,
+  "precision": "torch.float16",
+  "peak_gpu_memory_gb": 8.980488777160645,
+  "training_time_seconds": 909.2752267390001,
+  "epochs": 2,
+  "seed": 42,
+  "learning_rate": 0.0002,
+  "micro_batch_size": 4,
+  "gradient_accumulation": 4,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "lora_target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "gradient_clipping": 1.0,
+  "optimizer_step_attempts": 626,
+  "skipped_optimizer_steps": 2,
+  "best_epoch": 2,
+  "best_validation_loss": 0.10151110232873768,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.13655472602414198,
+      "validation_loss": 0.11348892264617463
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.08586716033086547,
+      "validation_loss": 0.10151110232873768
+    }
+  ],
+  "transformers_version": "5.20.2",
+  "peft_version": "0.21.2",
+  "torch_version": "2.11.0+cu130"
+}

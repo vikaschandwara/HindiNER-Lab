@@ -1,0 +1,3 @@
+# Offline checks + bootstrap; no torch or model weights needed.
+numpy
+pandas

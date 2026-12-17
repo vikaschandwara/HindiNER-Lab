@@ -1,0 +1,15 @@
+{
+  "total_erroneous_test_sentences": 640,
+  "reviewed_sentences": 30,
+  "sampling_seed": 42,
+  "sampling_method": "Uniform random sample of erroneous sentences",
+  "classification_unit": "One primary category per reviewed sentence",
+  "category_counts": {
+    "Multiple errors": 9,
+    "False positive": 7,
+    "Missed entity": 6,
+    "Boundary error": 5,
+    "Type confusion": 3
+  },
+  "review_method": "AI-assisted classification, human verified"
+}
